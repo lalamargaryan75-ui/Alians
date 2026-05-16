@@ -1,0 +1,157 @@
+<resources>
+
+    <string name="app_name">Alians</string>
+
+    <string name="home_subtitle">Smart Reality Finder</string>
+    <string name="home_tagline">FIND • REACH • CONNECT</string>
+
+    <string name="search_hint">Search WiFi, ATM, study place...</string>
+    <string name="search_hint_home">Search pharmacy, mall, ATM...</string>
+
+    <string name="search_button">Search</string>
+
+    <string name="quick_access">Quick Access</string>
+
+    <string name="wifi">📶&#10;WiFi</string>
+    <string name="atm">🏧&#10;ATM</string>
+    <string name="study_place">Cafe / Food</string>
+
+    <string name="pharmacy">💊&#10;Pharmacy</string>
+    <string name="mall">🏬&#10;Mall</string>
+
+    <string name="wc">Malls</string>
+
+    <string name="open_ai_assistant">Open AI Assistant</string>
+    <string name="ask_ai_assistant">ASK AI ASSISTANT</string>
+
+    <string name="live_info">Live Info</string>
+
+    <string name="map_title">Alians Map</string>
+    <string name="searching_for">Searching for:</string>
+
+    <string name="map_placeholder">Map will be here</string>
+    <string name="map_placeholder_subtitle">Next step: real Google Map</string>
+
+    <string name="nearest_place">Nearest Place</string>
+    <string name="nearby_results">Nearby Results</string>
+
+    <string name="distance_prefix">Distance: </string>
+    <string name="status_prefix">Status: </string>
+    <string name="confidence_prefix">Confidence: </string>
+    <string name="updated_prefix">Updated: </string>
+
+    <string name="open_details">Open details</string>
+    <string name="open_in_yandex">Open in Yandex</string>
+    <string name="open_in_google">Open in Google Maps</string>
+
+    <string name="nothing_selected">Nothing selected</string>
+
+    <string name="updated_5_min">5 min ago</string>
+    <string name="updated_12_min">12 min ago</string>
+
+    <string name="location_permission_denied">Location permission denied. Demo distances are used.</string>
+
+    <string name="location_not_found_demo_used">Could not get your location. Demo distances are used.</string>
+
+    <string name="location_enabled_message">Location is enabled</string>
+
+    <string name="location_denied_message">Location permission was denied</string>
+
+    <string name="user_location_detecting">Your location: detecting...</string>
+
+    <string name="user_location_denied">Your location: permission denied</string>
+
+    <string name="user_location_not_found_demo">Your location: not found, demo mode is used</string>
+
+    <string name="user_location_not_ready">Your location is not available yet</string>
+
+    <string name="route_not_ready">Location or nearest place is not ready</string>
+
+    <string name="user_location_found">You are here: %.5f, %.5f</string>
+
+    <string name="open_my_location_yandex">Open my location in Yandex Maps</string>
+
+    <string name="open_nearest_yandex">Open nearest place in Yandex Maps</string>
+
+    <string name="build_route_nearest">Build route to nearest place</string>
+
+    <string name="open_smart_map">OPEN SMART MAP</string>
+
+    <string name="ai_title">AI Assistant</string>
+
+    <string name="ai_subtitle">Describe what you need and get a smart suggestion.</string>
+
+    <string name="ai_hint">For example: I need medicine, I need WiFi, I need a quiet study place</string>
+
+    <string name="ai_smart_title">Smart Need Assistant</string>
+
+    <string name="ai_start_message">Write what you want, and I will suggest options 👇</string>
+
+    <string name="ai_input_hint">For example: I want to go with friends...</string>
+
+    <string name="ask_ai">Ask AI</string>
+
+    <string name="ai_answer_title">Answer</string>
+
+    <string name="ai_answer_placeholder">The AI answer will appear here.</string>
+
+    <string name="ai_empty_message">Please write what you need.</string>
+
+    <string name="ai_wifi_answer">You probably need a place with good WiFi. Press the button below and I will open nearby WiFi places.</string>
+
+    <string name="ai_atm_answer">It looks like you need cash or banking access. Press the button below and I will open nearby ATMs.</string>
+
+    <string name="ai_study_answer">You seem to need a quiet place for study or reading. Press the button below and I will open study places.</string>
+
+    <string name="ai_pharmacy_answer">You probably need a pharmacy or medicine. Press the button below and I will open nearby pharmacies.</string>
+
+    <string name="ai_unknown_answer">I could not clearly understand the request. Try words like WiFi, ATM, study, pharmacy, medicine.</string>
+
+    <string name="open_suggested_map">Open suggested map</string>
+
+    <string name="login_subtitle">Sign in to continue</string>
+
+    <string name="email_hint">Email</string>
+
+    <string name="password_hint">Password</string>
+
+    <string name="sign_in">Sign In</string>
+
+    <string name="continue_guest">Continue as Guest</string>
+
+    <string name="toast_fill_fields">Please fill in all fields</string>
+
+    <string name="toast_login_success">Login successful</string>
+
+    <string name="toast_guest_mode">Guest mode activated</string>
+
+    <string name="details_title">Place Details</string>
+
+    <string name="report_status">Report status</string>
+
+    <string name="it_works">It works</string>
+
+    <string name="not_working">Not working</string>
+
+    <string name="back">Back</string>
+
+    <string name="unknown_place">Unknown place</string>
+
+    <string name="no_status">No status</string>
+
+    <string name="no_update_info">No update info</string>
+
+    <string name="marked_working">Marked as working</string>
+
+    <string name="marked_not_working">Marked as not working</string>
+
+    <string name="status_working">Working</string>
+
+    <string name="status_not_working">Not working</string>
+
+    <string name="ai">AI</string>
+
+</resources>
+
+
+

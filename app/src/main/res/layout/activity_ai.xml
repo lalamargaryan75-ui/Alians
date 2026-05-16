@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smart Need Assistant"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0" />
+
+        <TextView
+            android:id="@+id/tvAiAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Գրիր ինչ ես ուզում գտնել 😊"
+            android:textColor="#37474F"
+            android:textSize="16sp"
+            android:layout_marginTop="14dp" />
+
+        <EditText
+            android:id="@+id/etAiInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:minLines="3"
+            android:hint="Օրինակ՝ ուզում եմ սուրճ"
+            android:gravity="top|start"
+            android:padding="14dp"
+            android:background="@android:drawable/edit_text" />
+
+        <Button
+            android:id="@+id/btnAskAi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ask AI"
+            android:textAllCaps="false"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#1565C0"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnOption1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Option 1"
+            android:textAllCaps="false"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/btnOption2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Option 2"
+            android:textAllCaps="false"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/btnOption3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Option 3"
+            android:textAllCaps="false"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>
+

@@ -1,0 +1,154 @@
+<resources>
+
+    <string name="app_name">Alians</string>
+
+    <string name="home_subtitle">Խելացի իրականության որոնիչ</string>
+    <string name="home_tagline">ԳՏԻՐ • ՀԱՍԻՐ • ԿԱՊՎԻՐ</string>
+
+    <string name="search_hint">Փնտրիր WiFi, ATM, ուսման վայր...</string>
+    <string name="search_hint_home">Փնտրել դեղատուն, մոլ, ATM...</string>
+
+    <string name="search_button">Որոնել</string>
+
+    <string name="quick_access">Արագ հասանելիություն</string>
+
+    <string name="wifi">📶&#10;WiFi</string>
+    <string name="atm">🏧&#10;ATM</string>
+    <string name="study_place">Սրճարան / սնունդ</string>
+
+    <string name="pharmacy">💊&#10;Դեղատուն</string>
+    <string name="mall">🏬&#10;Մոլ</string>
+
+    <string name="wc">Մոլեր</string>
+
+    <string name="open_ai_assistant">Բացել AI օգնականը</string>
+    <string name="ask_ai_assistant">ՀԱՐՑՆԵԼ AI ՕԳՆԱԿԱՆԻՆ</string>
+
+    <string name="live_info">Ուղիղ տեղեկատվություն</string>
+
+    <string name="map_title">Alians քարտեզ</string>
+    <string name="searching_for">Որոնվում է՝</string>
+
+    <string name="map_placeholder">Քարտեզը կլինի այստեղ</string>
+    <string name="map_placeholder_subtitle">Հաջորդ քայլ՝ իրական Google Map</string>
+
+    <string name="nearest_place">Ամենամոտ տեղը</string>
+    <string name="nearby_results">Մոտակա արդյունքներ</string>
+
+    <string name="distance_prefix">Հեռավորություն՝ </string>
+    <string name="status_prefix">Վիճակ՝ </string>
+    <string name="confidence_prefix">Հավաստիություն՝ </string>
+    <string name="updated_prefix">Թարմացվել է՝ </string>
+
+    <string name="open_details">Բացել մանրամասները</string>
+    <string name="open_in_yandex">Բացել Yandex-ում</string>
+    <string name="open_in_google">Բացել Google Maps-ում</string>
+
+    <string name="nothing_selected">Ոչինչ ընտրված չէ</string>
+
+    <string name="updated_5_min">5 րոպե առաջ</string>
+    <string name="updated_12_min">12 րոպե առաջ</string>
+
+    <string name="location_permission_denied">Տեղորոշման թույլտվությունը մերժվեց։ Օգտագործվում են demo տվյալներ։</string>
+    <string name="location_not_found_demo_used">Չհաջողվեց ստանալ քո տեղադրությունը։ Օգտագործվում են demo տվյալներ։</string>
+
+    <string name="location_enabled_message">Տեղորոշումը միացված է</string>
+    <string name="location_denied_message">Տեղորոշման թույլտվությունը մերժվեց</string>
+
+    <string name="user_location_detecting">Քո տեղադրությունը որոշվում է...</string>
+    <string name="user_location_denied">Քո տեղադրությունը հասանելի չէ․ թույլտվությունը մերժված է</string>
+
+    <string name="user_location_not_found_demo">Քո տեղադրությունը չի գտնվել, օգտագործվում է demo ռեժիմ</string>
+
+    <string name="user_location_not_ready">Քո տեղադրությունը դեռ հասանելի չէ</string>
+
+    <string name="route_not_ready">Տեղադրությունը կամ մոտակա տեղը դեռ պատրաստ չէ</string>
+
+    <string name="user_location_found">Դու այստեղ ես՝ %.5f, %.5f</string>
+
+    <string name="open_my_location_yandex">Բացել իմ տեղադրությունը Yandex Maps-ում</string>
+
+    <string name="open_nearest_yandex">Բացել մոտակա տեղը Yandex Maps-ում</string>
+
+    <string name="build_route_nearest">Կառուցել ճանապարհը դեպի մոտակա տեղը</string>
+
+    <string name="open_smart_map">ԲԱՑԵԼ ԽԵԼԱՑԻ ՔԱՐՏԵԶԸ</string>
+
+    <string name="ai_title">AI օգնական</string>
+
+    <string name="ai_subtitle">Գրիր ինչ ես ուզում գտնել և ստացիր խելացի առաջարկ։</string>
+
+    <string name="ai_hint">Օրինակ՝ պետք է դեղատուն, պետք է WiFi, պետք է հանգիստ տեղ սովորելու համար</string>
+
+    <string name="ai_smart_title">Smart Need Assistant</string>
+
+    <string name="ai_start_message">Գրիր ինչ ես ուզում, իսկ ես կառաջարկեմ տարբերակներ 👇</string>
+
+    <string name="ai_input_hint">Օրինակ՝ ընկերների հետ գնալ...</string>
+
+    <string name="ask_ai">Հարցնել AI-ին</string>
+
+    <string name="ai_answer_title">Պատասխան</string>
+
+    <string name="ai_answer_placeholder">AI-ի պատասխանը կհայտնվի այստեղ։</string>
+
+    <string name="ai_empty_message">Խնդրում եմ գրիր ինչ է պետք քեզ։</string>
+
+    <string name="ai_wifi_answer">Կարծես քեզ պետք է լավ WiFi ունեցող տեղ։ Սեղմիր ներքևի կոճակը, և ես կբացեմ մոտակա WiFi տեղերը։</string>
+
+    <string name="ai_atm_answer">Կարծես քեզ պետք է կանխիկ գումար կամ բանկոմատ։ Սեղմիր ներքևի կոճակը, և ես կբացեմ մոտակա ATM-ները։</string>
+
+    <string name="ai_study_answer">Կարծես քեզ պետք է հանգիստ տեղ սովորելու կամ կարդալու համար։ Սեղմիր ներքևի կոճակը, և ես կբացեմ ուսման վայրերը։</string>
+
+    <string name="ai_pharmacy_answer">Կարծես քեզ պետք է դեղատուն կամ դեղ։ Սեղմիր ներքևի կոճակը, և ես կբացեմ մոտակա դեղատները։</string>
+
+    <string name="ai_unknown_answer">Չկարողացա հստակ հասկանալ հարցումը։ Փորձիր գրել WiFi, ATM, study, pharmacy, medicine։</string>
+
+    <string name="open_suggested_map">Բացել առաջարկված քարտեզը</string>
+
+    <string name="login_subtitle">Մուտք գործիր շարունակելու համար</string>
+
+    <string name="email_hint">Էլ․ հասցե</string>
+
+    <string name="password_hint">Գաղտնաբառ</string>
+
+    <string name="sign_in">Մուտք</string>
+
+    <string name="continue_guest">Շարունակել որպես հյուր</string>
+
+    <string name="toast_fill_fields">Խնդրում եմ լրացրու բոլոր դաշտերը</string>
+
+    <string name="toast_login_success">Մուտքը հաջողվեց</string>
+
+    <string name="toast_guest_mode">Հյուրի ռեժիմը միացված է</string>
+
+    <string name="details_title">Տեղի մանրամասներ</string>
+
+    <string name="report_status">Նշել վիճակը</string>
+
+    <string name="it_works">Աշխատում է</string>
+
+    <string name="not_working">Չի աշխատում</string>
+
+    <string name="back">Հետ</string>
+
+    <string name="unknown_place">Անհայտ տեղ</string>
+
+    <string name="no_status">Վիճակ չկա</string>
+
+    <string name="no_update_info">Թարմացման տվյալ չկա</string>
+
+    <string name="marked_working">Նշվեց որպես աշխատող</string>
+
+    <string name="marked_not_working">Նշվեց որպես չաշխատող</string>
+
+    <string name="status_working">Աշխատում է</string>
+
+    <string name="status_not_working">Չի աշխատում</string>
+
+    <string name="ai">AI</string>
+
+</resources>
+
+
+

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alians"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"/>
+
+        <!-- SUBTITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Խելացի իրականության որոնիչ"
+            android:textSize="18sp"
+            android:textColor="#546E7A"
+            android:layout_marginTop="8dp"/>
+
+        <!-- SEARCH -->
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="28dp"
+            android:hint="Փնտրիր WiFi, ATM, ուսման վայր..."
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <!-- SEARCH BUTTON -->
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Որոնել"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#1565C0"
+            android:textColor="#FFFFFF"/>
+
+        <!-- QUICK ACCESS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Արագ հասանելիություն"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginTop="34dp"/>
+
+        <!-- FAST FOOD -->
+        <Button
+            android:id="@+id/btnWifi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍔 Fast Food"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#29B6F6"
+            android:textColor="#FFFFFF"/>
+
+        <!-- ATM -->
+        <Button
+            android:id="@+id/btnAtm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏧 ATM"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#7E57C2"
+            android:textColor="#FFFFFF"/>
+
+        <!-- MALL -->
+        <Button
+            android:id="@+id/btnStudy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛍 Mall-եր"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#26A69A"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnWc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛒 Սուպերմարկետներ"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#EF5350"
+            android:textColor="#FFFFFF"/>
+
+        <!-- AI BUTTON -->
+        <Button
+            android:id="@+id/btnAiAssistant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🤖 Բացել AI օգնականը"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="#FFA000"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</ScrollView>
+
+
+
